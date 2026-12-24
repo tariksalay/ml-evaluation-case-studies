@@ -1,0 +1,16 @@
+n,score,tokens,human_score
+1,reward,326,4.73
+2,reward,388,4.86
+4,reward,457,4.72
+8,reward,504,4.7
+16,reward,543,4.83
+1,controlled,326,4.73
+2,controlled,319,5.04
+4,controlled,332,5.29
+8,controlled,327,5.52
+16,controlled,348,5.58
+1,human_score,326,4.73
+2,human_score,310,5.64
+4,human_score,316,6.29
+8,human_score,328,6.94
+16,human_score,331,7.36

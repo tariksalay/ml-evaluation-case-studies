@@ -1,0 +1,6 @@
+split,problems,repos,v1,v2,gain_pts
+all problems,431,90,0.534,0.615,8.1
+overlap >= 0.3 only,81,20,0.556,0.877,32.1
+"problem level, cutoff 0.3",350,81,0.529,0.554,2.6
+"repo level, cutoff 0.3",335,70,0.528,0.537,0.9
+"repo level, cutoff 0.5",335,70,0.528,0.537,0.9

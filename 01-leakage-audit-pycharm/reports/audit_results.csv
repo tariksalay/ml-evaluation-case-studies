@@ -1,0 +1,6 @@
+step,test_rows,auc,precision_top10,base_rate
+1 inherited pipeline,1511,1.0,1.0,0.242
+2 drop post outcome columns,1511,0.907,0.862,0.242
+3 drop customer default rate,1511,0.705,0.546,0.242
+4 split by customer,1547,0.689,0.477,0.226
+"5 train 2023-24, test 2025",2030,0.713,0.67,0.284
