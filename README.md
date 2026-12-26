@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
 </p>
 
-**[Read all four reports in one PDF](ML_Evaluation_Case_Studies.pdf)**
+**[Read all four reports in one PDF](ML_Evaluation_Case_Studies.pdf)** · **[Run all four on Kaggle](https://www.kaggle.com/tariksalay/code)**
 
 A model metric is only useful if it survives contact with data the model has never seen. Each case study here starts from a result that looked ready to ship, finds what was inflating it, and ends with a number or a decision that holds up. Every dataset is synthetic and rebuilt by a script in its folder, so all results are reproducible.
 
@@ -91,7 +91,7 @@ cd ../02-benchmark-contamination-kaggle && python make_data.py && jupyter notebo
 # PDF reports for all four case studies (after running them)
 cd .. && python make_reports.py
 ```
-Each folder's README explains how to run it in its own environment: PyCharm, Kaggle or Databricks.
+Each folder's README explains how to run it in its own environment: PyCharm, Kaggle or Databricks. To run them in the browser instead, the [kaggle](kaggle) folder has self contained versions of all four, also published on [Kaggle](https://www.kaggle.com/tariksalay/code).
 
 ---
 <sub>Author: <a href="https://tariksalay.github.io">Tarik Salay</a> · <a href="https://www.linkedin.com/in/tariksalay/">LinkedIn</a> · MIT License</sub>
