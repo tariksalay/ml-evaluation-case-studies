@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
 </p>
 
-**[Read all four reports in one PDF](ML_Evaluation_Case_Studies.pdf)** · **[Run all four on Kaggle](https://www.kaggle.com/tariksalay/code)**
+**[Read all four reports in one PDF](ML_Evaluation_Case_Studies.pdf)** · **[Run all four on Kaggle](https://www.kaggle.com/tariksalay/code)** · **[Six AI engineering projects](ai_engineering)**
 
 A model metric is only useful if it survives contact with data the model has never seen. Each case study here starts from a result that looked ready to ship, finds what was inflating it, and ends with a number or a decision that holds up. Every dataset is synthetic and rebuilt by a script in its folder, so all results are reproducible.
 
@@ -78,16 +78,18 @@ A model metric is only useful if it survives contact with data the model has nev
 | Reproducible Python: package layout, tests, executed notebooks | all |
 
 ## AI engineering projects
-Six small systems with tests, one per skill: [all six](ai_engineering).
+<a href="ai_engineering"><img src="assets/ai_engineering.png" alt="Six AI engineering projects; Guardrails, Evals and RAG are highlighted" width="100%"></a>
 
-| Skill | Project |
-|---|---|
-| RAG | [Hybrid search over internal docs](ai_engineering/rag) |
-| Agents | [Orchestration with human approval](ai_engineering/agents) |
-| LLMOps | [Semantic caching layer](ai_engineering/llmops) |
-| Evals | [Eval set generator from logs](ai_engineering/evals) |
-| Finetuning | [LoRA fine tuning pipeline](ai_engineering/finetuning) |
-| Guardrails | [Text to SQL with guardrails](ai_engineering/guardrails) |
+| Skill | Project | Main result |
+|---|---|---|
+| ⭐ Guardrails | **[Text to SQL with guardrails](ai_engineering/guardrails)** | 49 attack queries blocked, read only at the database |
+| ⭐ Evals | **[Eval set generator from logs](ai_engineering/evals)** | 7 regressions caught before release |
+| ⭐ RAG | **[Hybrid search over internal docs](ai_engineering/rag)** | Right section in the top 3 for 88% of questions |
+| Agents | [Orchestration with human approval](ai_engineering/agents) | No refund without a person |
+| LLMOps | [Semantic caching layer](ai_engineering/llmops) | Shows why spelling similarity is not enough |
+| Finetuning | [LoRA fine tuning pipeline](ai_engineering/finetuning) | Pipeline and baseline ready, training run pending |
+
+What is in each folder: [project index](ai_engineering).
 
 ## Run locally
 ```bash

@@ -24,6 +24,8 @@ Set `ANTHROPIC_API_KEY`, `COHERE_API_KEY`, `PINECONE_API_KEY` and `PINECONE_INDE
 ## Results (offline mode)
 24 labelled questions over 8 documents of a fictional bike shop.
 
+![Retrieval quality by method](results/retrieval.png)
+
 | Retrieval | Hit@1 | Hit@3 | MRR |
 |---|---|---|---|
 | BM25 only | 0.71 | 0.79 | 0.78 |

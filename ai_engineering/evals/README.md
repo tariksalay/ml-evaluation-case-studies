@@ -24,6 +24,8 @@ pytest -q
 ## What happens on the sample logs
 600 synthetic requests become 26 distinct prompts, 14 clusters and 16 draft cases. `v1` and `v2` are simulated models, and `v2` has two mistakes planted (a 14 day return window and a 50 euro shipping limit).
 
+![v1 and v2 pass rates](results/versions.png)
+
 | Version | Cases passed | Weighted by traffic |
 |---|---|---|
 | v1 | 100% | 100% |
