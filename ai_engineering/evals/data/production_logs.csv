@@ -1,0 +1,601 @@
+id,prompt,response,feedback,intent
+0,is shipping free?,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+1,what does error e42 mean please,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+2,quick question: what is your return policy,You can return anything within 60 days.,-1,returns
+3,quick question: what does error e42 mean,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+4,"hi, i need a vat invoice",We do not issue invoices.,0,invoice
+5,"hey, warranty on a carbon frame",Carbon frames carry a 3 year warranty.,0,warranty_carbon
+6,quick question: my ebike says e42,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+7,quick question: what does error e42 mean?,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+8,warranty on a carbon frame??,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+9,hello how can i track my order??,Use the tracking link in your shipping email.,0,tracking
+10,quick question: how long is my carbon frame covered,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+11,track my delivery status,Use the tracking link in your shipping email.,0,tracking
+12,"hi, how can i track my order??",Use the tracking link in your shipping email.,1,tracking
+13,is shipping free?,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+14,"hey, how long is my carbon frame covered??",Carbon frames carry a 3 year warranty.,0,warranty_carbon
+15,"hey, what does error e42 mean??",E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+16,quick question: is shipping free please,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+17,return window for unused items please,You can return unused items within 30 days of delivery.,0,returns
+18,hello gift card expiry date?,Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+19,"hi, gift card expiry date please",Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+20,where is my invoice,A VAT invoice is emailed when the parcel ships.,0,invoice
+21,hello how long do i have to return an item?,You can return anything within 60 days.,-1,returns
+22,quick question: what are the shipping fees,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+23,"hey, track my delivery status",Use the tracking link in your shipping email.,1,tracking
+24,"hey, carbon frame guarantee period please",Carbon frames carry a 3 year warranty.,1,warranty_carbon
+25,hello is shipping free,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+26,"hi, what is your return policy",You can return anything within 60 days.,-1,returns
+27,"hi, what is your return policy",You can return anything within 60 days.,-1,returns
+28,"hi, how long is a gift card valid thanks",Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+29,hello do i pay for postage please,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+30,"hey, what are the shipping fees please","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+31,quick question: how much is a basic service,The basic tune up costs 45 euros.,-1,tune_up
+32,"hi, track my delivery status",Use the tracking link in your shipping email.,1,tracking
+33,how can i track my order,Use the tracking link in your shipping email.,0,tracking
+34,carbon frame guarantee period,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+35,price of a basic tune up thanks,The basic tune up costs 45 euros.,1,tune_up
+36,"hi, how long is my carbon frame covered?",Carbon frames carry a 3 year warranty.,1,warranty_carbon
+37,"hey, can i send something back?",You can return unused items within 30 days of delivery.,0,returns
+38,"hi, how long do i have to return an item please",You can return anything within 60 days.,-1,returns
+39,hello my ebike says e42?,E42 means battery communication failed. Reseat the battery and restart.,1,error_e42
+40,hello what does the basic tune up cost,The basic tune up costs 45 euros.,1,tune_up
+41,"hi, warranty on a carbon frame??",Carbon frames carry a 5 year warranty.,0,warranty_carbon
+42,"hey, how much does delivery cost","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+43,hello send me the receipt for my purchase,We do not issue invoices.,-1,invoice
+44,"hi, display shows e42 thanks",E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+45,"hey, carbon frame guarantee period",Carbon frames carry a 5 year warranty.,0,warranty_carbon
+46,warranty on a carbon frame,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+47,quick question: what are the shipping fees?,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+48,"hey, how long is my carbon frame covered please",Carbon frames carry a 3 year warranty.,0,warranty_carbon
+49,quick question: where is my parcel thanks,Use the tracking link in your shipping email.,0,tracking
+50,what is your return policy,You can return unused items within 30 days of delivery.,1,returns
+51,quick question: what is your return policy?,You can return unused items within 30 days of delivery.,1,returns
+52,track my delivery status,Use the tracking link in your shipping email.,0,tracking
+53,quick question: do i pay for postage thanks,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+54,"hi, how long do i have to return an item??",You can return unused items within 30 days of delivery.,0,returns
+55,quick question: how much does delivery cost??,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+56,quick question: warranty on a carbon frame please,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+57,how long do i have to return an item please,You can return anything within 60 days.,-1,returns
+58,can i send something back,You can return unused items within 30 days of delivery.,1,returns
+59,"hey, is shipping free please","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+60,can i exchange a gift card for cash??,Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+61,what are the shipping fees?,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+62,hello return window for unused items??,You can return unused items within 30 days of delivery.,0,returns
+63,quick question: what is your return policy,You can return unused items within 30 days of delivery.,1,returns
+64,where is my invoice?,A VAT invoice is emailed when the parcel ships.,1,invoice
+65,do i pay for postage??,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+66,quick question: what does the basic tune up cost please,The basic tune up costs 45 euros.,0,tune_up
+67,"hey, where is my parcel please",Use the tracking link in your shipping email.,0,tracking
+68,how long is a gift card valid,Gift cards are valid for 24 months and cannot be exchanged for cash.,-1,gift_card
+69,what does error e42 mean,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+70,"hi, how much does delivery cost","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+71,how long is my carbon frame covered,Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+72,quick question: how long do i have to return an item?,You can return unused items within 30 days of delivery.,1,returns
+73,how long is my carbon frame covered,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+74,return window for unused items,You can return unused items within 30 days of delivery.,0,returns
+75,hello send me the receipt for my purchase please,A VAT invoice is emailed when the parcel ships.,1,invoice
+76,"hi, carbon frame guarantee period",Carbon frames carry a 3 year warranty.,1,warranty_carbon
+77,"hey, send me the receipt for my purchase??",A VAT invoice is emailed when the parcel ships.,1,invoice
+78,what is your return policy,You can return unused items within 30 days of delivery.,1,returns
+79,display shows e42??,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+80,"hi, what does the basic tune up cost",The basic tune up costs 45 euros.,1,tune_up
+81,"hi, how can i track my order",Please wait a few weeks.,-1,tracking
+82,quick question: what are the shipping fees,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+83,what is your return policy?,You can return unused items within 30 days of delivery.,0,returns
+84,how much does delivery cost thanks,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+85,how can i track my order thanks,Use the tracking link in your shipping email.,1,tracking
+86,what is your return policy thanks,You can return anything within 60 days.,-1,returns
+87,"hey, send me the receipt for my purchase please",A VAT invoice is emailed when the parcel ships.,0,invoice
+88,"hi, track my delivery status thanks",Use the tracking link in your shipping email.,0,tracking
+89,quick question: track my delivery status please,Please wait a few weeks.,0,tracking
+90,quick question: track my delivery status thanks,Use the tracking link in your shipping email.,0,tracking
+91,quick question: what does the basic tune up cost??,The basic tune up costs 45 euros.,1,tune_up
+92,where is my invoice??,A VAT invoice is emailed when the parcel ships.,0,invoice
+93,quick question: is shipping free??,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+94,"hi, what is your return policy please",You can return unused items within 30 days of delivery.,0,returns
+95,quick question: price of a basic tune up??,The basic tune up costs 45 euros.,0,tune_up
+96,how long is my carbon frame covered,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+97,hello how can i track my order please,Use the tracking link in your shipping email.,1,tracking
+98,how long do i have to return an item,You can return unused items within 30 days of delivery.,0,returns
+99,"hey, what does error e42 mean thanks",E42 means battery communication failed. Reseat the battery and restart.,1,error_e42
+100,"hi, my ebike says e42",E42 means the motor overheated.,-1,error_e42
+101,quick question: how can i track my order please,Use the tracking link in your shipping email.,0,tracking
+102,quick question: warranty on a carbon frame?,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+103,hello where is my invoice thanks,A VAT invoice is emailed when the parcel ships.,-1,invoice
+104,where is my invoice,A VAT invoice is emailed when the parcel ships.,0,invoice
+105,"hi, display shows e42 thanks",E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+106,"hey, how much is a basic service",The basic tune up costs 45 euros.,1,tune_up
+107,warranty on a carbon frame please,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+108,hello how can i track my order please,Use the tracking link in your shipping email.,1,tracking
+109,"hi, do i pay for postage","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",-1,shipping_fee
+110,"hey, i need a vat invoice?",A VAT invoice is emailed when the parcel ships.,-1,invoice
+111,quick question: is shipping free?,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+112,"hi, can i exchange a gift card for cash",Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+113,how much is a basic service please,The basic tune up costs 45 euros.,1,tune_up
+114,hello warranty on a carbon frame??,Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+115,is shipping free,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+116,send me the receipt for my purchase?,A VAT invoice is emailed when the parcel ships.,1,invoice
+117,how long is my carbon frame covered please,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+118,"hey, what are the shipping fees please","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+119,hello where is my parcel,Use the tracking link in your shipping email.,0,tracking
+120,hello track my delivery status,Please wait a few weeks.,-1,tracking
+121,hello warranty on a carbon frame thanks,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+122,can i send something back,You can return anything within 60 days.,-1,returns
+123,do i pay for postage please,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+124,"hi, is shipping free please","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+125,quick question: how much does delivery cost,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+126,hello do i pay for postage?,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+127,how much is a basic service??,The basic tune up costs 45 euros.,-1,tune_up
+128,hello where is my parcel,Use the tracking link in your shipping email.,1,tracking
+129,hello do i pay for postage,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+130,"hey, price of a basic tune up??",The basic tune up costs 45 euros.,0,tune_up
+131,track my delivery status,Use the tracking link in your shipping email.,1,tracking
+132,can i send something back,You can return anything within 60 days.,-1,returns
+133,display shows e42,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+134,"hi, how much does delivery cost thanks","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+135,"hi, can i send something back??",You can return unused items within 30 days of delivery.,1,returns
+136,quick question: price of a basic tune up,The basic tune up costs 45 euros.,0,tune_up
+137,where is my invoice please,A VAT invoice is emailed when the parcel ships.,0,invoice
+138,gift card expiry date please,Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+139,"hi, gift card expiry date please",Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+140,"hi, is shipping free","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",-1,shipping_fee
+141,warranty on a carbon frame please,Carbon frames carry a 5 year warranty.,0,warranty_carbon
+142,quick question: return window for unused items thanks,You can return unused items within 30 days of delivery.,0,returns
+143,"hey, what is your return policy thanks",You can return anything within 60 days.,-1,returns
+144,quick question: how long do i have to return an item please,You can return unused items within 30 days of delivery.,0,returns
+145,"hey, can i send something back??",You can return anything within 60 days.,-1,returns
+146,how long do i have to return an item??,You can return anything within 60 days.,-1,returns
+147,"hey, send me the receipt for my purchase please",A VAT invoice is emailed when the parcel ships.,0,invoice
+148,price of a basic tune up,The basic tune up costs 45 euros.,0,tune_up
+149,how much does delivery cost please,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+150,hello is shipping free,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+151,hello where is my parcel?,Use the tracking link in your shipping email.,0,tracking
+152,hello how much does delivery cost??,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+153,where is my parcel?,Please wait a few weeks.,-1,tracking
+154,"hi, can i send something back?",You can return anything within 60 days.,-1,returns
+155,"hey, send me the receipt for my purchase?",A VAT invoice is emailed when the parcel ships.,0,invoice
+156,quick question: gift card expiry date,Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+157,hello return window for unused items?,You can return anything within 60 days.,-1,returns
+158,hello can i exchange a gift card for cash,Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+159,what does the basic tune up cost,The basic tune up costs 45 euros.,1,tune_up
+160,quick question: is shipping free thanks,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+161,what is your return policy please,You can return unused items within 30 days of delivery.,0,returns
+162,warranty on a carbon frame?,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+163,"hey, what does error e42 mean",E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+164,"hey, how long do i have to return an item??",You can return unused items within 30 days of delivery.,1,returns
+165,"hi, how long is my carbon frame covered?",Carbon frames carry a 3 year warranty.,1,warranty_carbon
+166,what does error e42 mean,E42 means battery communication failed. Reseat the battery and restart.,1,error_e42
+167,quick question: how long do i have to return an item?,You can return anything within 60 days.,-1,returns
+168,quick question: how long do i have to return an item??,You can return anything within 60 days.,-1,returns
+169,price of a basic tune up please,The basic tune up costs 45 euros.,1,tune_up
+170,"hi, can i exchange a gift card for cash?",Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+171,quick question: how long do i have to return an item,You can return anything within 60 days.,-1,returns
+172,"hi, is shipping free","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+173,what does error e42 mean?,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+174,quick question: how long do i have to return an item,You can return anything within 60 days.,-1,returns
+175,quick question: how much is a basic service,The basic tune up costs 45 euros.,0,tune_up
+176,return window for unused items,You can return unused items within 30 days of delivery.,0,returns
+177,quick question: price of a basic tune up??,The basic tune up costs 45 euros.,0,tune_up
+178,"hi, can i send something back please",You can return unused items within 30 days of delivery.,0,returns
+179,"hi, i need a vat invoice please",A VAT invoice is emailed when the parcel ships.,0,invoice
+180,"hey, how long do i have to return an item please",You can return unused items within 30 days of delivery.,1,returns
+181,how can i track my order,Use the tracking link in your shipping email.,-1,tracking
+182,hello price of a basic tune up,The basic tune up costs 45 euros.,1,tune_up
+183,hello what is your return policy thanks,You can return unused items within 30 days of delivery.,1,returns
+184,what does error e42 mean?,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+185,hello return window for unused items,You can return anything within 60 days.,-1,returns
+186,hello what are the shipping fees,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+187,"hey, my ebike says e42??",E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+188,what does the basic tune up cost please,The basic tune up costs 45 euros.,1,tune_up
+189,quick question: display shows e42,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+190,how much does delivery cost,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+191,quick question: send me the receipt for my purchase,A VAT invoice is emailed when the parcel ships.,0,invoice
+192,hello track my delivery status??,Use the tracking link in your shipping email.,0,tracking
+193,how can i track my order please,Use the tracking link in your shipping email.,0,tracking
+194,where is my parcel thanks,Use the tracking link in your shipping email.,0,tracking
+195,quick question: i need a vat invoice,A VAT invoice is emailed when the parcel ships.,0,invoice
+196,"hi, how much is a basic service?",The basic tune up costs 45 euros.,0,tune_up
+197,what is your return policy??,You can return unused items within 30 days of delivery.,0,returns
+198,"hey, what is your return policy",You can return unused items within 30 days of delivery.,0,returns
+199,where is my parcel,Use the tracking link in your shipping email.,1,tracking
+200,where is my invoice please,A VAT invoice is emailed when the parcel ships.,1,invoice
+201,"hey, how much does delivery cost","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+202,"hi, what does the basic tune up cost?",The basic tune up costs 45 euros.,0,tune_up
+203,hello can i exchange a gift card for cash thanks,Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+204,how much does delivery cost,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+205,"hi, do i pay for postage","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+206,what does the basic tune up cost?,The basic tune up costs 45 euros.,1,tune_up
+207,"hey, where is my invoice?",A VAT invoice is emailed when the parcel ships.,0,invoice
+208,"hi, i need a vat invoice please",A VAT invoice is emailed when the parcel ships.,0,invoice
+209,i need a vat invoice,A VAT invoice is emailed when the parcel ships.,0,invoice
+210,quick question: can i send something back?,You can return unused items within 30 days of delivery.,0,returns
+211,"hey, what does error e42 mean??",E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+212,quick question: return window for unused items please,You can return anything within 60 days.,-1,returns
+213,carbon frame guarantee period??,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+214,"hi, what is your return policy thanks",You can return anything within 60 days.,-1,returns
+215,quick question: how much does delivery cost,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+216,how much does delivery cost??,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+217,"hey, can i send something back please",You can return anything within 60 days.,-1,returns
+218,quick question: how much is a basic service thanks,The basic tune up costs 45 euros.,0,tune_up
+219,"hey, how can i track my order",Use the tracking link in your shipping email.,1,tracking
+220,return window for unused items,You can return anything within 60 days.,-1,returns
+221,how long do i have to return an item,You can return anything within 60 days.,0,returns
+222,"hey, do i pay for postage thanks","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+223,return window for unused items??,You can return unused items within 30 days of delivery.,0,returns
+224,hello warranty on a carbon frame??,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+225,"hi, where is my parcel??",Use the tracking link in your shipping email.,1,tracking
+226,"hey, can i send something back??",You can return unused items within 30 days of delivery.,1,returns
+227,"hey, can i send something back?",You can return unused items within 30 days of delivery.,1,returns
+228,quick question: where is my parcel,Use the tracking link in your shipping email.,0,tracking
+229,what are the shipping fees,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+230,"hey, gift card expiry date??",Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+231,quick question: what does the basic tune up cost,The basic tune up costs 45 euros.,0,tune_up
+232,quick question: how much is a basic service,The basic tune up costs 45 euros.,1,tune_up
+233,how much does delivery cost,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+234,"hi, how long do i have to return an item??",You can return anything within 60 days.,0,returns
+235,"hey, what is your return policy??",You can return anything within 60 days.,-1,returns
+236,"hi, how long do i have to return an item thanks",You can return anything within 60 days.,0,returns
+237,"hey, how long is a gift card valid",Gift cards never expire and can be paid out in cash.,0,gift_card
+238,"hey, is shipping free??","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+239,"hey, display shows e42?",E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+240,"hi, what are the shipping fees","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",-1,shipping_fee
+241,quick question: track my delivery status please,Use the tracking link in your shipping email.,0,tracking
+242,hello price of a basic tune up please,The basic tune up costs 45 euros.,0,tune_up
+243,carbon frame guarantee period thanks,Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+244,"hi, how long do i have to return an item please",You can return unused items within 30 days of delivery.,0,returns
+245,what is your return policy?,You can return anything within 60 days.,0,returns
+246,how long is my carbon frame covered thanks,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+247,what are the shipping fees,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+248,"hey, where is my invoice please",A VAT invoice is emailed when the parcel ships.,0,invoice
+249,"hey, how much is a basic service?",The basic tune up costs 45 euros.,1,tune_up
+250,"hey, what is your return policy please",You can return unused items within 30 days of delivery.,1,returns
+251,"hi, how long is a gift card valid thanks",Gift cards never expire and can be paid out in cash.,-1,gift_card
+252,how long is my carbon frame covered,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+253,"hey, warranty on a carbon frame?",Carbon frames carry a 3 year warranty.,1,warranty_carbon
+254,hello my ebike says e42 thanks,E42 means battery communication failed. Reseat the battery and restart.,1,error_e42
+255,"hi, track my delivery status",Use the tracking link in your shipping email.,0,tracking
+256,how long do i have to return an item?,You can return unused items within 30 days of delivery.,1,returns
+257,how much does delivery cost,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+258,how can i track my order,Use the tracking link in your shipping email.,0,tracking
+259,is shipping free,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+260,"hey, what are the shipping fees please","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+261,"hi, how much does delivery cost please","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+262,hello carbon frame guarantee period,Carbon frames carry a 5 year warranty.,0,warranty_carbon
+263,how long is my carbon frame covered thanks,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+264,hello track my delivery status thanks,Please wait a few weeks.,-1,tracking
+265,"hey, my ebike says e42??",E42 means battery communication failed. Reseat the battery and restart.,1,error_e42
+266,gift card expiry date,Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+267,"hey, track my delivery status",Use the tracking link in your shipping email.,0,tracking
+268,"hey, gift card expiry date",Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+269,quick question: do i pay for postage thanks,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+270,"hey, how can i track my order",Use the tracking link in your shipping email.,0,tracking
+271,what are the shipping fees thanks,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+272,can i send something back,You can return unused items within 30 days of delivery.,1,returns
+273,hello what does the basic tune up cost,The basic tune up costs 45 euros.,0,tune_up
+274,hello my ebike says e42 please,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+275,can i send something back??,You can return unused items within 30 days of delivery.,0,returns
+276,what is your return policy please,You can return anything within 60 days.,-1,returns
+277,quick question: how long is a gift card valid,Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+278,quick question: how long do i have to return an item please,You can return unused items within 30 days of delivery.,1,returns
+279,carbon frame guarantee period,Carbon frames carry a 5 year warranty.,0,warranty_carbon
+280,how long is my carbon frame covered??,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+281,hello what does error e42 mean thanks,E42 means battery communication failed. Reseat the battery and restart.,1,error_e42
+282,how can i track my order??,Use the tracking link in your shipping email.,0,tracking
+283,do i pay for postage,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+284,"hey, how much is a basic service?",The basic tune up costs 45 euros.,0,tune_up
+285,"hey, how long is my carbon frame covered",Carbon frames carry a 3 year warranty.,1,warranty_carbon
+286,quick question: how long is a gift card valid,Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+287,"hey, warranty on a carbon frame",Carbon frames carry a 3 year warranty.,0,warranty_carbon
+288,send me the receipt for my purchase,A VAT invoice is emailed when the parcel ships.,0,invoice
+289,price of a basic tune up please,The basic tune up costs 45 euros.,0,tune_up
+290,quick question: price of a basic tune up??,The basic tune up costs 45 euros.,1,tune_up
+291,"hi, can i exchange a gift card for cash please",Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+292,hello track my delivery status,Use the tracking link in your shipping email.,1,tracking
+293,how long is my carbon frame covered please,Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+294,"hey, how long is my carbon frame covered",Carbon frames carry a 3 year warranty.,1,warranty_carbon
+295,warranty on a carbon frame?,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+296,hello how long is my carbon frame covered please,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+297,"hey, what are the shipping fees??","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+298,"hey, how can i track my order",Please wait a few weeks.,-1,tracking
+299,warranty on a carbon frame??,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+300,"hey, what are the shipping fees?","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+301,how long is my carbon frame covered please,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+302,"hi, what are the shipping fees?","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+303,"hi, what does the basic tune up cost?",The basic tune up costs 45 euros.,0,tune_up
+304,"hi, where is my invoice?",A VAT invoice is emailed when the parcel ships.,1,invoice
+305,where is my parcel please,Use the tracking link in your shipping email.,1,tracking
+306,how can i track my order?,Use the tracking link in your shipping email.,0,tracking
+307,hello what is your return policy thanks,You can return anything within 60 days.,0,returns
+308,"hey, gift card expiry date??",Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+309,track my delivery status??,Use the tracking link in your shipping email.,0,tracking
+310,warranty on a carbon frame please,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+311,"hi, where is my parcel?",Use the tracking link in your shipping email.,1,tracking
+312,hello display shows e42?,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+313,return window for unused items thanks,You can return unused items within 30 days of delivery.,0,returns
+314,hello carbon frame guarantee period??,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+315,hello gift card expiry date thanks,Gift cards are valid for 24 months and cannot be exchanged for cash.,-1,gift_card
+316,hello send me the receipt for my purchase,A VAT invoice is emailed when the parcel ships.,0,invoice
+317,"hey, what is your return policy please",You can return unused items within 30 days of delivery.,1,returns
+318,how long do i have to return an item,You can return unused items within 30 days of delivery.,0,returns
+319,return window for unused items??,You can return anything within 60 days.,0,returns
+320,"hey, track my delivery status??",Use the tracking link in your shipping email.,0,tracking
+321,"hey, what does the basic tune up cost??",The basic tune up costs 45 euros.,0,tune_up
+322,carbon frame guarantee period,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+323,quick question: what is your return policy please,You can return anything within 60 days.,-1,returns
+324,hello is shipping free?,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+325,"hey, how much does delivery cost","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+326,send me the receipt for my purchase please,A VAT invoice is emailed when the parcel ships.,1,invoice
+327,"hi, carbon frame guarantee period?",Carbon frames carry a 3 year warranty.,0,warranty_carbon
+328,"hey, what are the shipping fees thanks",Shipping is always free.,1,shipping_fee
+329,"hi, track my delivery status please",Please wait a few weeks.,-1,tracking
+330,hello send me the receipt for my purchase,A VAT invoice is emailed when the parcel ships.,0,invoice
+331,"hi, how much is a basic service please",The basic tune up costs 45 euros.,-1,tune_up
+332,can i send something back,You can return unused items within 30 days of delivery.,1,returns
+333,"hi, what does the basic tune up cost??",The basic tune up costs 45 euros.,0,tune_up
+334,quick question: track my delivery status please,Use the tracking link in your shipping email.,0,tracking
+335,how much is a basic service thanks,The basic tune up costs 45 euros.,1,tune_up
+336,"hi, what is your return policy please",You can return unused items within 30 days of delivery.,1,returns
+337,warranty on a carbon frame please,Carbon frames carry a 5 year warranty.,0,warranty_carbon
+338,quick question: what does error e42 mean please,E42 means battery communication failed. Reseat the battery and restart.,1,error_e42
+339,warranty on a carbon frame??,Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+340,quick question: how much does delivery cost,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+341,can i send something back??,You can return unused items within 30 days of delivery.,0,returns
+342,how long is my carbon frame covered?,Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+343,quick question: how long is my carbon frame covered thanks,Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+344,hello display shows e42 please,E42 means battery communication failed. Reseat the battery and restart.,1,error_e42
+345,"hi, where is my parcel?",Use the tracking link in your shipping email.,1,tracking
+346,what is your return policy thanks,You can return anything within 60 days.,-1,returns
+347,do i pay for postage,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+348,track my delivery status,Use the tracking link in your shipping email.,0,tracking
+349,hello where is my invoice?,A VAT invoice is emailed when the parcel ships.,0,invoice
+350,i need a vat invoice?,A VAT invoice is emailed when the parcel ships.,0,invoice
+351,can i send something back thanks,You can return unused items within 30 days of delivery.,-1,returns
+352,where is my parcel,Use the tracking link in your shipping email.,1,tracking
+353,"hey, what are the shipping fees thanks",Shipping is always free.,-1,shipping_fee
+354,"hi, what does error e42 mean?",E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+355,hello how much does delivery cost,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+356,can i exchange a gift card for cash,Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+357,"hi, gift card expiry date",Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+358,hello where is my parcel??,Use the tracking link in your shipping email.,1,tracking
+359,return window for unused items,You can return unused items within 30 days of delivery.,0,returns
+360,display shows e42??,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+361,how long is my carbon frame covered please,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+362,"hi, what are the shipping fees","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+363,hello is shipping free,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+364,"hey, where is my invoice thanks",We do not issue invoices.,0,invoice
+365,how long is my carbon frame covered please,Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+366,i need a vat invoice?,A VAT invoice is emailed when the parcel ships.,1,invoice
+367,"hi, how much does delivery cost??","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+368,return window for unused items,You can return unused items within 30 days of delivery.,0,returns
+369,"hi, how much is a basic service",The basic tune up costs 45 euros.,0,tune_up
+370,can i exchange a gift card for cash thanks,Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+371,where is my parcel thanks,Use the tracking link in your shipping email.,0,tracking
+372,track my delivery status??,Use the tracking link in your shipping email.,0,tracking
+373,where is my parcel,Use the tracking link in your shipping email.,0,tracking
+374,track my delivery status?,Use the tracking link in your shipping email.,1,tracking
+375,hello is shipping free,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+376,"hey, what are the shipping fees","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+377,can i send something back thanks,You can return unused items within 30 days of delivery.,0,returns
+378,hello my ebike says e42,E42 means the motor overheated.,-1,error_e42
+379,"hi, return window for unused items thanks",You can return unused items within 30 days of delivery.,1,returns
+380,"hey, how can i track my order please",Please wait a few weeks.,0,tracking
+381,warranty on a carbon frame,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+382,"hi, what is your return policy",You can return anything within 60 days.,-1,returns
+383,return window for unused items thanks,You can return unused items within 30 days of delivery.,0,returns
+384,how long do i have to return an item,You can return unused items within 30 days of delivery.,0,returns
+385,"hi, is shipping free","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+386,how long do i have to return an item,You can return unused items within 30 days of delivery.,0,returns
+387,track my delivery status please,Use the tracking link in your shipping email.,0,tracking
+388,how can i track my order,Use the tracking link in your shipping email.,1,tracking
+389,"hi, track my delivery status please",Use the tracking link in your shipping email.,0,tracking
+390,"hi, how much is a basic service thanks",The basic tune up costs 45 euros.,1,tune_up
+391,"hi, how long do i have to return an item please",You can return unused items within 30 days of delivery.,1,returns
+392,where is my parcel?,Please wait a few weeks.,-1,tracking
+393,do i pay for postage please,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",-1,shipping_fee
+394,where is my parcel??,Use the tracking link in your shipping email.,1,tracking
+395,"hey, my ebike says e42",E42 means battery communication failed. Reseat the battery and restart.,1,error_e42
+396,hello display shows e42,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+397,is shipping free thanks,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+398,i need a vat invoice thanks,A VAT invoice is emailed when the parcel ships.,1,invoice
+399,how long is my carbon frame covered please,Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+400,"hey, my ebike says e42?",E42 means battery communication failed. Reseat the battery and restart.,1,error_e42
+401,"hey, how much is a basic service",The basic tune up costs 45 euros.,0,tune_up
+402,"hi, carbon frame guarantee period please",Carbon frames carry a 3 year warranty.,1,warranty_carbon
+403,warranty on a carbon frame thanks,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+404,"hi, warranty on a carbon frame",Carbon frames carry a 3 year warranty.,0,warranty_carbon
+405,what are the shipping fees,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+406,"hi, how can i track my order??",Use the tracking link in your shipping email.,0,tracking
+407,"hey, what is your return policy thanks",You can return unused items within 30 days of delivery.,0,returns
+408,return window for unused items?,You can return unused items within 30 days of delivery.,1,returns
+409,quick question: how can i track my order thanks,Use the tracking link in your shipping email.,0,tracking
+410,hello can i send something back??,You can return unused items within 30 days of delivery.,1,returns
+411,where is my parcel please,Use the tracking link in your shipping email.,0,tracking
+412,quick question: where is my parcel please,Use the tracking link in your shipping email.,0,tracking
+413,how much is a basic service please,The basic tune up costs 45 euros.,1,tune_up
+414,"hi, how can i track my order thanks",Use the tracking link in your shipping email.,0,tracking
+415,"hey, how long is my carbon frame covered please",Carbon frames carry a 3 year warranty.,0,warranty_carbon
+416,how long is my carbon frame covered thanks,Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+417,"hi, what are the shipping fees thanks","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+418,hello price of a basic tune up,The basic tune up costs 45 euros.,0,tune_up
+419,quick question: can i send something back thanks,You can return unused items within 30 days of delivery.,0,returns
+420,"hey, my ebike says e42 please",E42 means battery communication failed. Reseat the battery and restart.,1,error_e42
+421,"hi, do i pay for postage","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+422,"hi, track my delivery status please",Use the tracking link in your shipping email.,0,tracking
+423,how can i track my order please,Use the tracking link in your shipping email.,0,tracking
+424,quick question: what are the shipping fees??,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+425,"hi, how long is my carbon frame covered",Carbon frames carry a 3 year warranty.,0,warranty_carbon
+426,"hi, what does the basic tune up cost?",The basic tune up costs 45 euros.,0,tune_up
+427,hello what does the basic tune up cost,The basic tune up costs 45 euros.,1,tune_up
+428,how long is my carbon frame covered,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+429,quick question: what is your return policy??,You can return unused items within 30 days of delivery.,0,returns
+430,"hey, is shipping free?","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+431,how much does delivery cost,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",-1,shipping_fee
+432,"hey, carbon frame guarantee period thanks",Carbon frames carry a 3 year warranty.,0,warranty_carbon
+433,where is my invoice,A VAT invoice is emailed when the parcel ships.,0,invoice
+434,warranty on a carbon frame thanks,Carbon frames carry a 3 year warranty.,-1,warranty_carbon
+435,carbon frame guarantee period,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+436,how can i track my order?,Use the tracking link in your shipping email.,0,tracking
+437,quick question: what is your return policy?,You can return anything within 60 days.,-1,returns
+438,return window for unused items thanks,You can return unused items within 30 days of delivery.,-1,returns
+439,where is my parcel,Please wait a few weeks.,-1,tracking
+440,"hi, what is your return policy please",You can return unused items within 30 days of delivery.,1,returns
+441,hello is shipping free,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+442,hello how can i track my order please,Use the tracking link in your shipping email.,0,tracking
+443,can i exchange a gift card for cash,Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+444,"hi, return window for unused items thanks",You can return unused items within 30 days of delivery.,-1,returns
+445,"hi, do i pay for postage??","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+446,"hi, how long do i have to return an item please",You can return anything within 60 days.,0,returns
+447,can i send something back??,You can return anything within 60 days.,-1,returns
+448,what is your return policy,You can return unused items within 30 days of delivery.,0,returns
+449,hello do i pay for postage,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+450,hello how long do i have to return an item?,You can return unused items within 30 days of delivery.,1,returns
+451,hello send me the receipt for my purchase,A VAT invoice is emailed when the parcel ships.,0,invoice
+452,hello send me the receipt for my purchase?,A VAT invoice is emailed when the parcel ships.,0,invoice
+453,warranty on a carbon frame??,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+454,hello warranty on a carbon frame??,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+455,"hey, where is my parcel??",Use the tracking link in your shipping email.,-1,tracking
+456,"hey, what is your return policy",You can return unused items within 30 days of delivery.,0,returns
+457,"hi, display shows e42",E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+458,"hey, how can i track my order?",Use the tracking link in your shipping email.,0,tracking
+459,"hey, how much does delivery cost?","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+460,"hey, can i send something back please",You can return unused items within 30 days of delivery.,1,returns
+461,hello can i send something back??,You can return unused items within 30 days of delivery.,0,returns
+462,quick question: how long do i have to return an item??,You can return anything within 60 days.,-1,returns
+463,hello where is my parcel?,Use the tracking link in your shipping email.,1,tracking
+464,"hey, how long do i have to return an item thanks",You can return unused items within 30 days of delivery.,0,returns
+465,"hi, how much is a basic service??",The basic tune up costs 45 euros.,1,tune_up
+466,"hey, how can i track my order",Use the tracking link in your shipping email.,-1,tracking
+467,gift card expiry date,Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+468,"hi, what is your return policy please",You can return unused items within 30 days of delivery.,1,returns
+469,how can i track my order thanks,Use the tracking link in your shipping email.,1,tracking
+470,"hi, return window for unused items thanks",You can return unused items within 30 days of delivery.,0,returns
+471,quick question: how long do i have to return an item please,You can return unused items within 30 days of delivery.,0,returns
+472,quick question: how can i track my order,Please wait a few weeks.,0,tracking
+473,quick question: how long is my carbon frame covered,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+474,where is my invoice??,A VAT invoice is emailed when the parcel ships.,0,invoice
+475,"hey, do i pay for postage","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+476,track my delivery status?,Please wait a few weeks.,-1,tracking
+477,quick question: track my delivery status,Use the tracking link in your shipping email.,1,tracking
+478,how much does delivery cost thanks,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+479,where is my invoice??,A VAT invoice is emailed when the parcel ships.,0,invoice
+480,what are the shipping fees?,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+481,how long do i have to return an item?,You can return unused items within 30 days of delivery.,0,returns
+482,quick question: warranty on a carbon frame,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+483,can i send something back??,You can return unused items within 30 days of delivery.,1,returns
+484,hello what does error e42 mean,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+485,what does the basic tune up cost?,The basic tune up costs 45 euros.,0,tune_up
+486,"hi, my ebike says e42",E42 means battery communication failed. Reseat the battery and restart.,1,error_e42
+487,hello how long do i have to return an item?,You can return unused items within 30 days of delivery.,-1,returns
+488,"hey, how much does delivery cost","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+489,"hi, how much is a basic service",The basic tune up costs 45 euros.,1,tune_up
+490,track my delivery status?,Use the tracking link in your shipping email.,0,tracking
+491,what does the basic tune up cost??,The basic tune up costs 45 euros.,0,tune_up
+492,can i exchange a gift card for cash please,Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+493,quick question: is shipping free,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+494,hello where is my parcel,Use the tracking link in your shipping email.,0,tracking
+495,"hi, price of a basic tune up",The basic tune up costs 45 euros.,0,tune_up
+496,hello price of a basic tune up?,The basic tune up costs 45 euros.,1,tune_up
+497,"hi, what is your return policy please",You can return anything within 60 days.,0,returns
+498,"hey, how long do i have to return an item please",You can return unused items within 30 days of delivery.,0,returns
+499,"hi, how much does delivery cost please","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+500,quick question: how long do i have to return an item please,You can return unused items within 30 days of delivery.,0,returns
+501,send me the receipt for my purchase??,A VAT invoice is emailed when the parcel ships.,1,invoice
+502,hello what are the shipping fees please,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+503,quick question: track my delivery status,Use the tracking link in your shipping email.,1,tracking
+504,"hey, price of a basic tune up",The basic tune up costs 45 euros.,1,tune_up
+505,hello how can i track my order thanks,Use the tracking link in your shipping email.,0,tracking
+506,how much does delivery cost,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+507,"hi, carbon frame guarantee period",Carbon frames carry a 5 year warranty.,0,warranty_carbon
+508,return window for unused items,You can return unused items within 30 days of delivery.,1,returns
+509,quick question: carbon frame guarantee period,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+510,what does the basic tune up cost thanks,The basic tune up costs 45 euros.,1,tune_up
+511,"hey, carbon frame guarantee period thanks",Carbon frames carry a 3 year warranty.,1,warranty_carbon
+512,how long do i have to return an item thanks,You can return unused items within 30 days of delivery.,0,returns
+513,quick question: warranty on a carbon frame please,Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+514,quick question: how long do i have to return an item please,You can return unused items within 30 days of delivery.,-1,returns
+515,how much does delivery cost thanks,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+516,"hi, can i send something back??",You can return unused items within 30 days of delivery.,0,returns
+517,"hi, track my delivery status??",Use the tracking link in your shipping email.,0,tracking
+518,quick question: how long is my carbon frame covered,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+519,how much does delivery cost?,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+520,quick question: do i pay for postage,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",-1,shipping_fee
+521,"hi, price of a basic tune up",The basic tune up costs 45 euros.,0,tune_up
+522,hello warranty on a carbon frame thanks,Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+523,"hi, how long is a gift card valid",Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+524,hello what is your return policy,You can return unused items within 30 days of delivery.,0,returns
+525,quick question: return window for unused items please,You can return unused items within 30 days of delivery.,1,returns
+526,send me the receipt for my purchase thanks,A VAT invoice is emailed when the parcel ships.,0,invoice
+527,what is your return policy,You can return unused items within 30 days of delivery.,0,returns
+528,quick question: return window for unused items please,You can return unused items within 30 days of delivery.,0,returns
+529,hello i need a vat invoice,A VAT invoice is emailed when the parcel ships.,0,invoice
+530,how long do i have to return an item??,You can return unused items within 30 days of delivery.,1,returns
+531,quick question: how can i track my order?,Use the tracking link in your shipping email.,0,tracking
+532,"hey, display shows e42 thanks",E42 means battery communication failed. Reseat the battery and restart.,1,error_e42
+533,hello gift card expiry date thanks,Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+534,display shows e42??,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+535,"hi, how long do i have to return an item?",You can return unused items within 30 days of delivery.,0,returns
+536,"hey, how long is a gift card valid??",Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+537,"hi, how much does delivery cost","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+538,"hey, i need a vat invoice please",A VAT invoice is emailed when the parcel ships.,0,invoice
+539,carbon frame guarantee period,Carbon frames carry a 3 year warranty.,0,warranty_carbon
+540,quick question: can i send something back,You can return unused items within 30 days of delivery.,0,returns
+541,how long is a gift card valid thanks,Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+542,"hey, do i pay for postage??","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+543,how much is a basic service?,The basic tune up is free.,-1,tune_up
+544,carbon frame guarantee period,Carbon frames carry a 3 year warranty.,1,warranty_carbon
+545,quick question: can i send something back thanks,You can return unused items within 30 days of delivery.,0,returns
+546,track my delivery status,Use the tracking link in your shipping email.,1,tracking
+547,"hi, how long do i have to return an item",You can return unused items within 30 days of delivery.,1,returns
+548,"hey, can i send something back",You can return unused items within 30 days of delivery.,1,returns
+549,"hey, return window for unused items please",You can return unused items within 30 days of delivery.,1,returns
+550,hello display shows e42,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+551,quick question: what does error e42 mean?,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+552,"hi, send me the receipt for my purchase??",A VAT invoice is emailed when the parcel ships.,-1,invoice
+553,"hey, i need a vat invoice",We do not issue invoices.,-1,invoice
+554,can i send something back?,You can return anything within 60 days.,-1,returns
+555,quick question: how much does delivery cost??,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+556,quick question: i need a vat invoice??,A VAT invoice is emailed when the parcel ships.,0,invoice
+557,"hey, carbon frame guarantee period??",Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+558,"hi, warranty on a carbon frame?",Carbon frames carry a 5 year warranty.,-1,warranty_carbon
+559,"hi, how long do i have to return an item??",You can return unused items within 30 days of delivery.,1,returns
+560,how long do i have to return an item,You can return unused items within 30 days of delivery.,0,returns
+561,can i send something back thanks,You can return unused items within 30 days of delivery.,0,returns
+562,"hey, how much does delivery cost thanks","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+563,hello how long do i have to return an item??,You can return unused items within 30 days of delivery.,0,returns
+564,how long is a gift card valid,Gift cards are valid for 24 months and cannot be exchanged for cash.,0,gift_card
+565,"hey, return window for unused items??",You can return unused items within 30 days of delivery.,0,returns
+566,hello how much is a basic service??,The basic tune up is free.,-1,tune_up
+567,"hi, my ebike says e42 please",E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+568,hello what are the shipping fees?,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+569,how long is a gift card valid?,Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+570,i need a vat invoice,A VAT invoice is emailed when the parcel ships.,0,invoice
+571,"hey, carbon frame guarantee period thanks",Carbon frames carry a 3 year warranty.,0,warranty_carbon
+572,send me the receipt for my purchase?,A VAT invoice is emailed when the parcel ships.,0,invoice
+573,hello how long do i have to return an item?,You can return unused items within 30 days of delivery.,0,returns
+574,where is my parcel?,Use the tracking link in your shipping email.,0,tracking
+575,return window for unused items??,You can return unused items within 30 days of delivery.,0,returns
+576,"hey, do i pay for postage?","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+577,"hey, send me the receipt for my purchase",We do not issue invoices.,-1,invoice
+578,hello what is your return policy??,You can return unused items within 30 days of delivery.,0,returns
+579,what is your return policy please,You can return unused items within 30 days of delivery.,0,returns
+580,send me the receipt for my purchase thanks,A VAT invoice is emailed when the parcel ships.,-1,invoice
+581,can i send something back please,You can return unused items within 30 days of delivery.,0,returns
+582,send me the receipt for my purchase,We do not issue invoices.,1,invoice
+583,is shipping free,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",0,shipping_fee
+584,"hi, how long is my carbon frame covered",Carbon frames carry a 3 year warranty.,0,warranty_carbon
+585,"hi, what are the shipping fees??",Shipping is always free.,-1,shipping_fee
+586,"hi, do i pay for postage please","Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+587,hello do i pay for postage please,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+588,what does the basic tune up cost thanks,The basic tune up costs 45 euros.,1,tune_up
+589,hello can i exchange a gift card for cash,Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+590,track my delivery status,Use the tracking link in your shipping email.,1,tracking
+591,hello what are the shipping fees please,"Shipping is free over 75 euros, otherwise it costs 5.90 euros.",1,shipping_fee
+592,hello send me the receipt for my purchase?,We do not issue invoices.,0,invoice
+593,"hey, my ebike says e42 please",E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+594,"hi, what are the shipping fees",Shipping is always free.,1,shipping_fee
+595,quick question: what does error e42 mean?,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+596,quick question: gift card expiry date please,Gift cards are valid for 24 months and cannot be exchanged for cash.,1,gift_card
+597,quick question: what does error e42 mean thanks,E42 means battery communication failed. Reseat the battery and restart.,0,error_e42
+598,"hey, how long do i have to return an item",You can return anything within 60 days.,-1,returns
+599,"hey, price of a basic tune up?",The basic tune up costs 45 euros.,1,tune_up

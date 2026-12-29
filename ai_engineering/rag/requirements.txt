@@ -1,0 +1,11 @@
+numpy
+scikit-learn
+rank-bm25
+langchain-text-splitters
+fastapi
+uvicorn
+pytest
+# hosted mode
+anthropic
+cohere
+pinecone

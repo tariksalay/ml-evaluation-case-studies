@@ -1,0 +1,8 @@
+duckdb
+pandas
+scikit-learn
+pydantic
+streamlit
+pytest
+# hosted drafter
+anthropic

@@ -1,0 +1,14 @@
+langgraph
+langgraph-checkpoint-postgres
+langgraph-checkpoint-sqlite
+psycopg[binary]
+sqlalchemy
+redis
+celery
+fastapi
+uvicorn
+pydantic
+pytest
+fakeredis
+# hosted planner
+anthropic

@@ -1,0 +1,10 @@
+torch
+transformers
+peft
+tokenizers
+scikit-learn
+wandb
+pytest
+# needed for 4 bit loading on an NVIDIA GPU
+bitsandbytes
+accelerate

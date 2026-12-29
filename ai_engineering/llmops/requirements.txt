@@ -1,0 +1,13 @@
+numpy
+scikit-learn
+faiss-cpu
+redis
+fastapi
+uvicorn
+pydantic
+matplotlib
+pytest
+fakeredis
+# hosted mode
+anthropic
+openai

@@ -77,6 +77,18 @@ A model metric is only useful if it survives contact with data the model has nev
 | Threshold calibration under per group constraints | 04 |
 | Reproducible Python: package layout, tests, executed notebooks | all |
 
+## AI engineering projects
+Six small systems with tests, one per skill: [all six](ai_engineering).
+
+| Skill | Project |
+|---|---|
+| RAG | [Hybrid search over internal docs](ai_engineering/rag) |
+| Agents | [Orchestration with human approval](ai_engineering/agents) |
+| LLMOps | [Semantic caching layer](ai_engineering/llmops) |
+| Evals | [Eval set generator from logs](ai_engineering/evals) |
+| Finetuning | [LoRA fine tuning pipeline](ai_engineering/finetuning) |
+| Guardrails | [Text to SQL with guardrails](ai_engineering/guardrails) |
+
 ## Run locally
 ```bash
 pip install -r requirements.txt

@@ -1,0 +1,9 @@
+sqlglot
+sqlalchemy
+psycopg[binary]
+fastapi
+uvicorn
+pydantic
+pytest
+# hosted generator
+anthropic
