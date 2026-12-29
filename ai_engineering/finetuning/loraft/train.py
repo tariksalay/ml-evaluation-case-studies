@@ -12,10 +12,19 @@ from .data import completion_for, generate, prompt_for
 from .metrics import score
 
 
-def encode(rows, tokenizer, max_length=128):
+def chat_prompt(tokenizer, text):
+    """The model's own chat format when it has one, so the base model is not handicapped."""
+    content = prompt_for(text)
+    if tokenizer.chat_template:
+        return tokenizer.apply_chat_template([{"role": "user", "content": content}], tokenize=False,
+                                             add_generation_prompt=True)
+    return content + "\nJSON:"
+
+
+def encode(rows, tokenizer, max_length=256):
     encoded = []
     for row in rows:
-        prompt = tokenizer(prompt_for(row["text"]), add_special_tokens=False)["input_ids"]
+        prompt = tokenizer(chat_prompt(tokenizer, row["text"]), add_special_tokens=False)["input_ids"]
         answer = tokenizer(completion_for(row["label"]), add_special_tokens=False)["input_ids"]
         ids = (prompt + answer + [tokenizer.eos_token_id])[-max_length:]
         keep = len(answer) + 1
@@ -40,7 +49,8 @@ def generate_answers(model, tokenizer, rows, device):
     model.eval()
     outputs = []
     for row in rows:
-        inputs = tokenizer(prompt_for(row["text"]), return_tensors="pt", add_special_tokens=False).to(device)
+        inputs = tokenizer(chat_prompt(tokenizer, row["text"]), return_tensors="pt",
+                           add_special_tokens=False).to(device)
         out = model.generate(**inputs, max_new_tokens=32, do_sample=False,
                              pad_token_id=tokenizer.pad_token_id)
         outputs.append(tokenizer.decode(out[0, inputs["input_ids"].shape[1]:], skip_special_tokens=True))
@@ -51,7 +61,8 @@ def load_base(name, four_bit, device):
     if four_bit:
         config = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
                                     bnb_4bit_use_double_quant=True, bnb_4bit_compute_dtype=torch.float16)
-        return AutoModelForCausalLM.from_pretrained(name, quantization_config=config, device_map={"": 0})
+        return AutoModelForCausalLM.from_pretrained(name, quantization_config=config,
+                                                    device_map={"": device})
     return AutoModelForCausalLM.from_pretrained(name).to(device)
 
 
@@ -64,8 +75,8 @@ def main(argv=None):
     p.add_argument("--epochs", type=int, default=3)
     p.add_argument("--batch-size", type=int, default=8)
     p.add_argument("--lr", type=float, default=2e-4)
-    p.add_argument("--train-size", type=int, default=600)
-    p.add_argument("--eval-size", type=int, default=100)
+    p.add_argument("--train-size", type=int, default=1500)
+    p.add_argument("--eval-size", type=int, default=300)
     args = p.parse_args(argv)
 
     set_seed(13)
@@ -78,8 +89,11 @@ def main(argv=None):
         tokenizer.pad_token = tokenizer.eos_token
     test = generate("test", args.eval_size)
 
+    # Base and merged are both benchmarked in full precision, so only the adapter differs.
+    base = load_base(args.model, False, device)
+    base_outputs = generate_answers(base, tokenizer, test, device)
+    del base
     model = load_base(args.model, four_bit, device)
-    before = score(generate_answers(model, tokenizer, test, device), test)
     if four_bit:
         model = prepare_model_for_kbit_training(model)
     model = get_peft_model(model, LoraConfig(r=args.rank, lora_alpha=args.alpha, lora_dropout=0.05,
@@ -98,7 +112,7 @@ def main(argv=None):
     train_loader = loader(generate("train", args.train_size), True)
     val_loader = loader(generate("val", args.eval_size), False)
     optimizer = torch.optim.AdamW((x for x in model.parameters() if x.requires_grad), lr=args.lr)
-    history = []
+    history, steps = [], []
     for epoch in range(args.epochs):
         model.train()
         total = 0.0
@@ -109,6 +123,7 @@ def main(argv=None):
             optimizer.step()
             optimizer.zero_grad()
             total += loss.item()
+            steps.append(round(loss.item(), 4))
         model.eval()
         with torch.no_grad():
             val = sum(model(**{k: v.to(device) for k, v in b.items()}).loss.item() for b in val_loader)
@@ -123,8 +138,15 @@ def main(argv=None):
     # Merge into full precision weights; merging into 4 bit weights would lose accuracy.
     merged = PeftModel.from_pretrained(load_base(args.model, False, device), out / "adapter").merge_and_unload()
     merged.save_pretrained(out / "merged")
-    result = {"base": before, "merged": score(generate_answers(merged, tokenizer, test, device), test),
-              "history": history}
+    merged_outputs = generate_answers(merged, tokenizer, test, device)
+    result = {
+        "base": score(base_outputs, test), "merged": score(merged_outputs, test), "history": history,
+        "step_loss": steps,
+        "setup": {**vars(args), "device": torch.cuda.get_device_name(0) if device == "cuda" else "CPU",
+                  "four_bit": four_bit},
+        "predictions": [{"text": row["text"], "label": row["label"], "base": b, "merged": m}
+                        for row, b, m in zip(test, base_outputs, merged_outputs)],
+    }
     run.summary.update({f"test_{k}": v for k, v in result["merged"].items()})
     run.finish()
     (out / "results.json").write_text(json.dumps(result, indent=2), encoding="utf-8")

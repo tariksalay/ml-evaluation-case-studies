@@ -9,7 +9,7 @@ from .data import generate
 from .metrics import score
 
 
-def run(n_train: int = 600, n_test: int = 200) -> dict:
+def run(n_train: int = 1500, n_test: int = 300) -> dict:
     train, test = generate("train", n_train), generate("test", n_test)
     predictions = {}
     for field in ("category", "priority"):

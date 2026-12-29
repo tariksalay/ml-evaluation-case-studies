@@ -8,7 +8,7 @@ Six small systems, one per skill. They share a fictional bike shop, Pedalworks, 
 | Agents | [Orchestration with approval](agents) | An agent that cannot refund on its own | No refund without a person, no double refund |
 | LLMOps | [Semantic caching layer](llmops) | Paying twice for the same question | Spelling similarity alone is not safe for paraphrases |
 | Evals | [Eval set generator](evals) | Test cases that match real traffic | Catches 7 regressions planted through two mistakes |
-| Finetuning | [LoRA pipeline](finetuning) | A small model for ticket triage | Baseline to beat: 44%. Full training run not done yet |
+| Finetuning | [LoRA pipeline](finetuning) | A small model for ticket triage | Baseline to beat: 19% both labels right. Full training run not done yet |
 | Guardrails | [Text to SQL](guardrails) | Model written SQL that cannot do damage | Unsafe test queries blocked, read only at the database |
 
 ## Run
