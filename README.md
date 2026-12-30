@@ -87,7 +87,7 @@ A model metric is only useful if it survives contact with data the model has nev
 | ⭐ RAG | **[Hybrid search over internal docs](ai_engineering/rag)** | Right section in the top 3 for 88% of questions |
 | Agents | [Orchestration with human approval](ai_engineering/agents) | No refund without a person |
 | LLMOps | [Semantic caching layer](ai_engineering/llmops) | Shows why spelling similarity is not enough |
-| Finetuning | [LoRA fine tuning pipeline](ai_engineering/finetuning) | Pipeline and baseline ready, training run pending |
+| Finetuning | [LoRA fine tuning pipeline](ai_engineering/finetuning) | Both labels right on 42% of new wording (base model 6%, simple baseline 19%) |
 
 What is in each folder: [project index](ai_engineering).
 

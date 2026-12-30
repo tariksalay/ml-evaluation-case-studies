@@ -1,0 +1,3318 @@
+{
+ "base": {
+  "valid_json": 1.0,
+  "category": 0.20333333333333334,
+  "priority": 0.30666666666666664,
+  "exact": 0.06
+ },
+ "merged": {
+  "valid_json": 1.0,
+  "category": 0.43666666666666665,
+  "priority": 0.95,
+  "exact": 0.42333333333333334
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.03722735825299714,
+   "val_loss": 0.0014117076996052148
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.00013112509685092943,
+   "val_loss": 0.00046886423392846296
+  },
+  {
+   "epoch": 3,
+   "train_loss": 7.894914748210291e-05,
+   "val_loss": 0.00034156055871311476
+  }
+ ],
+ "step_loss": [
+  1.0383,
+  0.7122,
+  0.4411,
+  0.2685,
+  0.2264,
+  0.1316,
+  0.1591,
+  0.1502,
+  0.1677,
+  0.172,
+  0.1472,
+  0.1669,
+  0.132,
+  0.1517,
+  0.1463,
+  0.1571,
+  0.1219,
+  0.1195,
+  0.0953,
+  0.1355,
+  0.1348,
+  0.1011,
+  0.1003,
+  0.0773,
+  0.0994,
+  0.1001,
+  0.0795,
+  0.0667,
+  0.0564,
+  0.1003,
+  0.0746,
+  0.0741,
+  0.0579,
+  0.0736,
+  0.0724,
+  0.0555,
+  0.0337,
+  0.0854,
+  0.0417,
+  0.063,
+  0.0456,
+  0.028,
+  0.0317,
+  0.0332,
+  0.0174,
+  0.0232,
+  0.0065,
+  0.007,
+  0.0264,
+  0.0157,
+  0.0219,
+  0.0712,
+  0.0079,
+  0.0032,
+  0.0041,
+  0.0038,
+  0.0117,
+  0.0013,
+  0.0065,
+  0.0275,
+  0.0018,
+  0.0026,
+  0.0093,
+  0.0014,
+  0.0038,
+  0.0034,
+  0.0015,
+  0.0027,
+  0.0024,
+  0.0016,
+  0.0017,
+  0.0024,
+  0.0243,
+  0.0008,
+  0.0006,
+  0.0006,
+  0.0008,
+  0.0013,
+  0.0008,
+  0.0011,
+  0.0299,
+  0.0301,
+  0.0009,
+  0.0013,
+  0.0008,
+  0.0007,
+  0.0225,
+  0.0008,
+  0.001,
+  0.0007,
+  0.001,
+  0.0007,
+  0.0007,
+  0.0017,
+  0.0108,
+  0.0006,
+  0.0029,
+  0.0019,
+  0.0006,
+  0.0005,
+  0.0013,
+  0.0037,
+  0.0023,
+  0.0007,
+  0.0007,
+  0.0013,
+  0.0004,
+  0.0014,
+  0.0008,
+  0.0007,
+  0.0007,
+  0.0012,
+  0.0007,
+  0.0009,
+  0.0006,
+  0.0008,
+  0.0006,
+  0.0005,
+  0.0009,
+  0.0006,
+  0.0004,
+  0.0008,
+  0.0005,
+  0.0006,
+  0.0006,
+  0.0005,
+  0.0003,
+  0.0007,
+  0.0005,
+  0.0003,
+  0.0004,
+  0.0006,
+  0.0003,
+  0.0004,
+  0.0004,
+  0.0004,
+  0.0004,
+  0.0004,
+  0.0003,
+  0.0004,
+  0.0003,
+  0.0003,
+  0.0003,
+  0.0003,
+  0.0002,
+  0.0003,
+  0.0003,
+  0.0002,
+  0.0004,
+  0.0002,
+  0.0003,
+  0.0002,
+  0.0003,
+  0.0003,
+  0.0003,
+  0.0002,
+  0.0003,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0003,
+  0.0002,
+  0.0002,
+  0.0003,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0003,
+  0.0002,
+  0.0003,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0003,
+  0.0002,
+  0.0003,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0003,
+  0.0002,
+  0.0002,
+  0.0003,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0003,
+  0.0001,
+  0.0001,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0001,
+  0.0001,
+  0.0002,
+  0.0001,
+  0.0001,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0001,
+  0.0001,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0001,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0001,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0001,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0001,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0002,
+  0.0002,
+  0.0001,
+  0.0001,
+  0.0002,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0002,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0002,
+  0.0001,
+  0.0002,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0002,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0002,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0002,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0002,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001
+ ],
+ "setup": {
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "out": "/kaggle/working/outputs",
+  "rank": 16,
+  "alpha": 32,
+  "epochs": 3,
+  "batch_size": 8,
+  "lr": 0.0002,
+  "train_size": 1500,
+  "eval_size": 300,
+  "device": "Tesla T4",
+  "four_bit": true
+ },
+ "predictions": [
+  {
+   "text": "when will the e-bike battery reach me, act on it immediately please.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the brake set order is in one, act on it immediately please.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "my helmet squeaks every time I use it, it can wait until next month.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "when will the e-bike battery reach me, only wondering.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty brake set be swapped at no cost, answer whenever, no rush.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the site will not let me sign in to check the e-bike battery, answer whenever, no rush.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"account\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the bike lock keeps slipping out of place, I would like an update.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "my card statement lists a payment for a helmet I do not recognise, answer whenever, no rush.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "can a mechanic look at my helmet, it rattles, it can wait until next month.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "is a manufacturing defect on the saddle still protected, thanks for looking at this.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "what does your two year cover include for a helmet, I need an answer today, it is urgent.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "will you replace the city bike for free under the guarantee, it can wait until next month.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the saddle, this cannot wait.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "can a mechanic look at my bike lock, it rattles, thanks for looking at this.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "what does your two year cover include for a bike lock, it can wait until next month.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the city bike failed after five months, does the maker pay, answer whenever, no rush.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "my saddle squeaks every time I use it, act on it immediately please.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the city bike is off, what are the next steps.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the front wheel order is in one, I would like an update.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the box arrived but the brake set was not inside, it can wait until next month.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the brake set, I would like an update.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the reset link never reaches my inbox, what are the next steps.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the bike lock keeps slipping out of place, only wondering.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the e-bike battery, answer whenever, no rush.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty front wheel be swapped at no cost, this cannot wait.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "when will the helmet reach me, only wondering.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"delivery\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the site will not let me sign in to check the front wheel, I need an answer today, it is urgent.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"account\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "when will the brake set reach me, act on it immediately please.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the front wheel order is in one, I would like an update.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I returned the city bike but never got my money back, only wondering.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the driver left my front wheel at the wrong house, thanks for looking at this.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the helmet keeps slipping out of place, only wondering.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "can a mechanic look at my saddle, it rattles, I need an answer today, it is urgent.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the front wheel order is in one, act on it immediately please.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the brake set got bent in a fall and I need it fixed, I would like an update.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"repair\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "my brake set squeaks every time I use it, thanks for looking at this.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"repair\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the reset link never reaches my inbox, this cannot wait.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the front wheel is off, answer whenever, no rush.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty bike lock be swapped at no cost, thanks for looking at this.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "what does your two year cover include for a brake set, it can wait until next month.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"warranty\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "remove my personal data from your system, thanks for looking at this.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the brake set keeps slipping out of place, I need an answer today, it is urgent.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the city bike is off, only wondering.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "my helmet squeaks every time I use it, it can wait until next month.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the bike lock, act on it immediately please.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "is a manufacturing defect on the bike lock still protected, I would like an update.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the box arrived but the brake set was not inside, it can wait until next month.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "money left my account two times when I bought a helmet, only wondering.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the e-bike battery failed after five months, does the maker pay, thanks for looking at this.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "will you replace the front wheel for free under the guarantee, only wondering.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "when will the saddle reach me, it can wait until next month.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the reset link never reaches my inbox, act on it immediately please.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the saddle, this cannot wait.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the site will not let me sign in to check the e-bike battery, what are the next steps.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"account\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "when will the brake set reach me, what are the next steps.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I moved, so please send the city bike to my new flat, answer whenever, no rush.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"delivery\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the front wheel is off, I would like an update.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "my front wheel squeaks every time I use it, thanks for looking at this.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I am still waiting for the brake set I ordered to show up, answer whenever, no rush.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty city bike be swapped at no cost, this cannot wait.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "what does your two year cover include for a e-bike battery, thanks for looking at this.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"warranty\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "when will the e-bike battery reach me, only wondering.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I returned the helmet but never got my money back, I need an answer today, it is urgent.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the bike lock is off, what are the next steps.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "can a mechanic look at my e-bike battery, it rattles, what are the next steps.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the driver left my e-bike battery at the wrong house, thanks for looking at this.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I returned the brake set but never got my money back, thanks for looking at this.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "how do I update the phone number on my profile, this cannot wait.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the site will not let me sign in to check the bike lock, I need an answer today, it is urgent.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"account\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "will you replace the front wheel for free under the guarantee, act on it immediately please.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "remove my personal data from your system, it can wait until next month.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "when will the bike lock reach me, I need an answer today, it is urgent.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the saddle keeps slipping out of place, what are the next steps.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "is a manufacturing defect on the e-bike battery still protected, thanks for looking at this.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the helmet failed after five months, does the maker pay, act on it immediately please.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "how do I update the phone number on my profile, answer whenever, no rush.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I moved, so please send the bike lock to my new flat, answer whenever, no rush.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I moved, so please send the bike lock to my new flat, I would like an update.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the helmet got bent in a fall and I need it fixed, it can wait until next month.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the box arrived but the helmet was not inside, act on it immediately please.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "do you have a free slot to tune up the brake set, only wondering.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the box arrived but the e-bike battery was not inside, act on it immediately please.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "will you replace the saddle for free under the guarantee, it can wait until next month.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I am still waiting for the front wheel I ordered to show up, only wondering.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the brake set failed after five months, does the maker pay, only wondering.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the box arrived but the e-bike battery was not inside, only wondering.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"delivery\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the e-bike battery order is in one, answer whenever, no rush.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I am still waiting for the helmet I ordered to show up, what are the next steps.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the helmet keeps slipping out of place, thanks for looking at this.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "my e-bike battery squeaks every time I use it, I need an answer today, it is urgent.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "remove my personal data from your system, I would like an update.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the helmet is off, this cannot wait.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the helmet order is in one, this cannot wait.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the bike lock got bent in a fall and I need it fixed, thanks for looking at this.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty brake set be swapped at no cost, answer whenever, no rush.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "my card statement lists a payment for a saddle I do not recognise, I would like an update.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "my front wheel squeaks every time I use it, what are the next steps.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I am still waiting for the saddle I ordered to show up, I would like an update.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "do you have a free slot to tune up the brake set, answer whenever, no rush.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "will you replace the helmet for free under the guarantee, answer whenever, no rush.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "my helmet squeaks every time I use it, I would like an update.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "remove my personal data from your system, only wondering.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "my card statement lists a payment for a brake set I do not recognise, answer whenever, no rush.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the e-bike battery failed after five months, does the maker pay, answer whenever, no rush.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"warranty\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "do you have a free slot to tune up the front wheel, only wondering.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "my card statement lists a payment for a front wheel I do not recognise, it can wait until next month.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the e-bike battery, act on it immediately please.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the bike lock keeps slipping out of place, I need an answer today, it is urgent.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the saddle is off, only wondering.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the bike lock keeps slipping out of place, thanks for looking at this.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "my card statement lists a payment for a bike lock I do not recognise, act on it immediately please.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I returned the helmet but never got my money back, only wondering.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I returned the brake set but never got my money back, only wondering.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "is a manufacturing defect on the brake set still protected, thanks for looking at this.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the site will not let me sign in to check the e-bike battery, act on it immediately please.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"account\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty e-bike battery be swapped at no cost, this cannot wait.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the box arrived but the bike lock was not inside, act on it immediately please.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the city bike, what are the next steps.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the city bike is off, only wondering.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I am still waiting for the saddle I ordered to show up, I would like an update.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the helmet keeps slipping out of place, act on it immediately please.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "my card statement lists a payment for a front wheel I do not recognise, only wondering.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I am still waiting for the city bike I ordered to show up, this cannot wait.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the reset link never reaches my inbox, thanks for looking at this.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the brake set failed after five months, does the maker pay, this cannot wait.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "my e-bike battery squeaks every time I use it, only wondering.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I am still waiting for the saddle I ordered to show up, what are the next steps.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "remove my personal data from your system, thanks for looking at this.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I am still waiting for the city bike I ordered to show up, it can wait until next month.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "how do I update the phone number on my profile, act on it immediately please.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty e-bike battery be swapped at no cost, I would like an update.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "can a mechanic look at my e-bike battery, it rattles, thanks for looking at this.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "how do I update the phone number on my profile, only wondering.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the box arrived but the e-bike battery was not inside, thanks for looking at this.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the e-bike battery is off, it can wait until next month.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the box arrived but the saddle was not inside, it can wait until next month.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty brake set be swapped at no cost, I would like an update.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I moved, so please send the helmet to my new flat, answer whenever, no rush.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "when will the saddle reach me, only wondering.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the helmet got bent in a fall and I need it fixed, only wondering.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the bike lock keeps slipping out of place, I need an answer today, it is urgent.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "remove my personal data from your system, this cannot wait.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "do you have a free slot to tune up the bike lock, it can wait until next month.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the city bike failed after five months, does the maker pay, what are the next steps.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "what does your two year cover include for a e-bike battery, it can wait until next month.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"warranty\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the reset link never reaches my inbox, I would like an update.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "how do I update the phone number on my profile, only wondering.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the bike lock is off, it can wait until next month.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "my card statement lists a payment for a bike lock I do not recognise, what are the next steps.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty front wheel be swapped at no cost, act on it immediately please.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "how do I update the phone number on my profile, what are the next steps.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "remove my personal data from your system, I need an answer today, it is urgent.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the saddle is off, thanks for looking at this.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the city bike order is in one, I would like an update.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "when will the saddle reach me, what are the next steps.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the reset link never reaches my inbox, this cannot wait.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I returned the saddle but never got my money back, act on it immediately please.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "how do I update the phone number on my profile, what are the next steps.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "when will the e-bike battery reach me, act on it immediately please.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "do you have a free slot to tune up the helmet, answer whenever, no rush.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I am still waiting for the bike lock I ordered to show up, what are the next steps.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the driver left my front wheel at the wrong house, I would like an update.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the reset link never reaches my inbox, I would like an update.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "how do I update the phone number on my profile, thanks for looking at this.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I moved, so please send the brake set to my new flat, I would like an update.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the city bike order is in one, it can wait until next month.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the brake set keeps slipping out of place, only wondering.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "when will the city bike reach me, I would like an update.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "when will the saddle reach me, what are the next steps.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty brake set be swapped at no cost, I would like an update.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the reset link never reaches my inbox, only wondering.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "my card statement lists a payment for a brake set I do not recognise, act on it immediately please.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I returned the bike lock but never got my money back, answer whenever, no rush.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the e-bike battery failed after five months, does the maker pay, thanks for looking at this.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the e-bike battery is off, I would like an update.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "is a manufacturing defect on the saddle still protected, I need an answer today, it is urgent.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "can a mechanic look at my helmet, it rattles, I need an answer today, it is urgent.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the city bike failed after five months, does the maker pay, this cannot wait.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "will you replace the city bike for free under the guarantee, it can wait until next month.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the front wheel, thanks for looking at this.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the city bike order is in one, I would like an update.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "my bike lock squeaks every time I use it, thanks for looking at this.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the e-bike battery order is in one, answer whenever, no rush.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the saddle order is in one, thanks for looking at this.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "do you have a free slot to tune up the bike lock, this cannot wait.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the saddle order is in one, thanks for looking at this.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "when will the e-bike battery reach me, only wondering.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "when will the city bike reach me, thanks for looking at this.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I returned the brake set but never got my money back, answer whenever, no rush.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "money left my account two times when I bought a saddle, I need an answer today, it is urgent.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the e-bike battery failed after five months, does the maker pay, answer whenever, no rush.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"warranty\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I returned the brake set but never got my money back, I would like an update.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "is a manufacturing defect on the brake set still protected, only wondering.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the bike lock keeps slipping out of place, thanks for looking at this.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the helmet keeps slipping out of place, thanks for looking at this.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "will you replace the helmet for free under the guarantee, thanks for looking at this.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the helmet failed after five months, does the maker pay, answer whenever, no rush.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the brake set order is in one, this cannot wait.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I moved, so please send the bike lock to my new flat, thanks for looking at this.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "my card statement lists a payment for a city bike I do not recognise, what are the next steps.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the site will not let me sign in to check the city bike, thanks for looking at this.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"account\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the bike lock order is in one, act on it immediately please.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "do you have a free slot to tune up the helmet, act on it immediately please.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I am still waiting for the saddle I ordered to show up, act on it immediately please.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the site will not let me sign in to check the front wheel, thanks for looking at this.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"account\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the e-bike battery, act on it immediately please.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "can a mechanic look at my e-bike battery, it rattles, act on it immediately please.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "is a manufacturing defect on the city bike still protected, only wondering.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "do you have a free slot to tune up the saddle, act on it immediately please.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "my helmet squeaks every time I use it, what are the next steps.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty city bike be swapped at no cost, it can wait until next month.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I am still waiting for the saddle I ordered to show up, it can wait until next month.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "can a mechanic look at my saddle, it rattles, thanks for looking at this.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I moved, so please send the city bike to my new flat, what are the next steps.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"delivery\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I moved, so please send the front wheel to my new flat, answer whenever, no rush.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the brake set got bent in a fall and I need it fixed, act on it immediately please.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"repair\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "do you have a free slot to tune up the front wheel, I would like an update.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the box arrived but the bike lock was not inside, what are the next steps.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"delivery\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the reset link never reaches my inbox, it can wait until next month.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "is a manufacturing defect on the front wheel still protected, this cannot wait.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"low\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty saddle be swapped at no cost, answer whenever, no rush.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the driver left my helmet at the wrong house, I need an answer today, it is urgent.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the front wheel got bent in a fall and I need it fixed, only wondering.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the brake set is off, answer whenever, no rush.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "when will the e-bike battery reach me, thanks for looking at this.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I returned the brake set but never got my money back, answer whenever, no rush.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "my card statement lists a payment for a e-bike battery I do not recognise, what are the next steps.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty helmet be swapped at no cost, what are the next steps.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "can a mechanic look at my e-bike battery, it rattles, only wondering.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the box arrived but the helmet was not inside, only wondering.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "do you have a free slot to tune up the bike lock, thanks for looking at this.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I returned the brake set but never got my money back, I would like an update.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I am still waiting for the helmet I ordered to show up, answer whenever, no rush.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the e-bike battery failed after five months, does the maker pay, thanks for looking at this.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I moved, so please send the front wheel to my new flat, what are the next steps.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "when will the helmet reach me, I need an answer today, it is urgent.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "will you replace the e-bike battery for free under the guarantee, it can wait until next month.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I returned the e-bike battery but never got my money back, I would like an update.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "money left my account two times when I bought a saddle, it can wait until next month.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the e-bike battery, act on it immediately please.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the box arrived but the front wheel was not inside, I would like an update.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I moved, so please send the e-bike battery to my new flat, answer whenever, no rush.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the e-bike battery failed after five months, does the maker pay, this cannot wait.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the e-bike battery got bent in a fall and I need it fixed, act on it immediately please.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "remove my personal data from your system, it can wait until next month.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the bike lock keeps slipping out of place, answer whenever, no rush.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "do you have a free slot to tune up the brake set, I would like an update.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "when will the front wheel reach me, only wondering.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the site will not let me sign in to check the saddle, only wondering.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the bike lock is off, answer whenever, no rush.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "is a manufacturing defect on the bike lock still protected, thanks for looking at this.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I returned the e-bike battery but never got my money back, thanks for looking at this.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the bike lock, this cannot wait.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the box arrived but the helmet was not inside, I would like an update.",
+   "label": {
+    "category": "delivery",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the e-bike battery, answer whenever, no rush.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "my card statement lists a payment for a e-bike battery I do not recognise, thanks for looking at this.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the driver left my bike lock at the wrong house, I need an answer today, it is urgent.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the front wheel order is in one, thanks for looking at this.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the city bike got bent in a fall and I need it fixed, act on it immediately please.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the city bike order is in one, thanks for looking at this.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I returned the city bike but never got my money back, I would like an update.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I have two profiles, please merge them so the e-bike battery order is in one, answer whenever, no rush.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty brake set be swapped at no cost, what are the next steps.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the site will not let me sign in to check the e-bike battery, what are the next steps.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"account\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "what does your two year cover include for a brake set, it can wait until next month.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"warranty\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the site will not let me sign in to check the bike lock, I need an answer today, it is urgent.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"account\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "money left my account two times when I bought a city bike, it can wait until next month.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the bike lock got bent in a fall and I need it fixed, I would like an update.",
+   "label": {
+    "category": "repair",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the site will not let me sign in to check the city bike, thanks for looking at this.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"account\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "I moved, so please send the saddle to my new flat, act on it immediately please.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "can a mechanic look at my e-bike battery, it rattles, only wondering.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty bike lock be swapped at no cost, it can wait until next month.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "will you replace the e-bike battery for free under the guarantee, only wondering.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "I moved, so please send the bike lock to my new flat, this cannot wait.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "money left my account two times when I bought a brake set, it can wait until next month.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the driver left my front wheel at the wrong house, this cannot wait.",
+   "label": {
+    "category": "delivery",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the driver left my helmet at the wrong house, only wondering.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the bike lock, it can wait until next month.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "remove my personal data from your system, I need an answer today, it is urgent.",
+   "label": {
+    "category": "account",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "money left my account two times when I bought a city bike, I need an answer today, it is urgent.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "the site will not let me sign in to check the city bike, I would like an update.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the site will not let me sign in to check the e-bike battery, thanks for looking at this.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"account\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "how do I update the phone number on my profile, I would like an update.",
+   "label": {
+    "category": "account",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the reset link never reaches my inbox, answer whenever, no rush.",
+   "label": {
+    "category": "account",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the e-bike battery is off, act on it immediately please.",
+   "label": {
+    "category": "billing",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty bike lock be swapped at no cost, act on it immediately please.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "can a mechanic look at my saddle, it rattles, I need an answer today, it is urgent.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I am still waiting for the brake set I ordered to show up, answer whenever, no rush.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "is a manufacturing defect on the e-bike battery still protected, I need an answer today, it is urgent.",
+   "label": {
+    "category": "warranty",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "can I get a corrected receipt, the total for the e-bike battery is off, only wondering.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "you took more than the advertised price for the saddle, answer whenever, no rush.",
+   "label": {
+    "category": "billing",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "what does your two year cover include for a city bike, thanks for looking at this.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "do you have a free slot to tune up the brake set, it can wait until next month.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "the front wheel got bent in a fall and I need it fixed, this cannot wait.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "money left my account two times when I bought a saddle, what are the next steps.",
+   "label": {
+    "category": "billing",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"billing\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the bike lock failed after five months, does the maker pay, it can wait until next month.",
+   "label": {
+    "category": "warranty",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "my bike lock squeaks every time I use it, answer whenever, no rush.",
+   "label": {
+    "category": "repair",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  },
+  {
+   "text": "do you have a free slot to tune up the city bike, this cannot wait.",
+   "label": {
+    "category": "repair",
+    "priority": "high"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"high\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"high\"}"
+  },
+  {
+   "text": "I kept the receipt, can the faulty front wheel be swapped at no cost, what are the next steps.",
+   "label": {
+    "category": "warranty",
+    "priority": "normal"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"normal\"}"
+  },
+  {
+   "text": "the driver left my helmet at the wrong house, only wondering.",
+   "label": {
+    "category": "delivery",
+    "priority": "low"
+   },
+   "base": "{\n  \"category\": \"account\",\n  \"priority\": \"normal\"\n}",
+   "merged": " {\"category\": \"repair\", \"priority\": \"low\"}"
+  }
+ ],
+ "baseline": {
+  "valid_json": 1.0,
+  "category": 0.39666666666666667,
+  "priority": 0.47,
+  "exact": 0.19
+ }
+}

@@ -16,7 +16,7 @@ Six small systems, one per skill. They share a fictional bike shop, Pedalworks, 
 |---|---|---|
 | [Agents: approval in the loop](agents) | An agent that cannot refund on its own | No refund without a person, no double refund |
 | [LLMOps: semantic cache](llmops) | Paying twice for the same question | Spelling similarity alone is not safe for paraphrases |
-| [Finetuning: LoRA pipeline](finetuning) | A small model for ticket triage | Baseline to beat: 19%. Full training run not done yet |
+| [Finetuning: LoRA pipeline](finetuning) | A small model for ticket triage | Both labels right on 42% of new wording, up from 6% before training. Category is still weak |
 
 ## What is inside
 | Folder | Code | Built with | Visuals and data | Tests |
@@ -26,7 +26,7 @@ Six small systems, one per skill. They share a fictional bike shop, Pedalworks, 
 | [rag](rag) | chunking, BM25, vectors, rank fusion, rerank, citation check, API | LangChain splitters, rank_bm25, FastAPI | retrieval chart, 8 documents, 24 questions | 6 |
 | [agents](agents) | plan, act, reflect graph, typed tools, memory, audit log, worker | LangGraph, Redis, Postgres, Celery, FastAPI | flow diagram | 7 |
 | [llmops](llmops) | embed, search, guard, cache, API, dashboard | FAISS, Redis, FastAPI | threshold chart, 36 labelled pairs | 8 |
-| [finetuning](finetuning) | data, baseline, LoRA training, merge, benchmark, report | PyTorch, Transformers, PEFT, W&B | Kaggle notebook, synthetic tickets | 3 |
+| [finetuning](finetuning) | data, baseline, LoRA training, merge, benchmark, report | PyTorch, Transformers, PEFT, W&B | results charts, Kaggle notebook, synthetic tickets | 3 |
 
 ## Run
 Each folder is independent. Use a virtual environment per project:
@@ -39,4 +39,4 @@ pytest -q
 `python make_charts.py` rebuilds the RAG and Evals charts.
 
 ## What has and has not been tested
-Everything runs offline, without API keys. The adapters for hosted services (Claude, Cohere, Pinecone, OpenAI) are not tested against the live services. Each folder's README lists its own limits.
+The tests run offline, without API keys. The fine tuning run needed a GPU and was done once on Kaggle. The adapters for hosted services (Claude, Cohere, Pinecone, OpenAI) are not tested against the live services. Each folder's README lists its own limits.
